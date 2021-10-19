@@ -1,1 +1,1 @@
-Welcome to the foxrestapiclient wiki!
+Wybierz interesujące Cię urządzenie z menu. 
