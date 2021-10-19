@@ -1,3 +1,5 @@
+<!-- toc -->
+
 ## DIM1S2 - ściemniacz 230V
 DIM1S2 to ściemniacz oświetlenia zasilanego napięciem 230 V. Współpracuje zarówno z klasycznymi, jak i ledowymi źródłami światła. Wyjątkową cechą ściemniacza DIMMER FOX jest możliwość konfiguracji minimalnego i maksymalnego poziomu świecenia, co pozwala na pozbycie się efektu migania żarówek LED przy niskich poziomach natężenia światła. Zapewnia płynne przejście pomiędzy zadanymi poziomami jasności. Czas rozjaśniania i ściemniania jest konfigurowalny. Więcej informacji znajdziesz [tutaj](https://www.fif.com.pl/pl/fox-system-sterowania-wi-fi/1282-dimmer-sciemniacz-230-v.html).
 
